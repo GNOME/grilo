@@ -2,47 +2,48 @@
 # Copyright (C) 2026 grilo's COPYRIGHT HOLDER
 # This file is distributed under the same license as the grilo package.
 # Nicat Xalid <nicat.m@pm.me>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: grilo master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/grilo/issues/\n"
-"POT-Creation-Date: 2025-03-20 18:11+0000\n"
-"PO-Revision-Date: 2026-11-12 12:27+0400\n"
-"Last-Translator: \n"
-"Language-Team: Azerbaijani <Azerbaijani>\n"
+"POT-Creation-Date: 2026-11-21 13:28+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.10\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: libs/net/grl-net-mock.c:93
 msgid "No mock definition found"
-msgstr ""
+msgstr "Sınaq tərifi tapılmadı"
 
 #: libs/net/grl-net-mock.c:104
 #, c-format
 msgid "Could not find mock content %s"
-msgstr ""
+msgstr "“%s” sınaq məzmunu tapılmadı"
 
 #: libs/net/grl-net-mock.c:121
 #, c-format
 msgid "Could not access mock content: %s"
-msgstr ""
+msgstr "Sınaq məzmununa müraciət etmək mümkün olmadı: %s"
 
 #: libs/net/grl-net-wc.c:465
 msgid "Cannot connect to the server"
-msgstr "Serverə bağlana bilmir"
+msgstr "Serverə qoşulmaq mümkün deyil"
 
 #: libs/net/grl-net-wc.c:471
 msgid "Cannot connect to the proxy server"
-msgstr "Proksi serverə qoşula bilmir"
+msgstr "Proksi serverə qoşulmaq mümkün deyil"
 
 #: libs/net/grl-net-wc.c:481
 #, c-format
 msgid "Invalid request URI or header: %s"
-msgstr "Etibarsız sorğu URL-ı və ya başlığı: %s"
+msgstr "Etibarsız sorğu URI-si və ya başlığı: %s"
 
 #: libs/net/grl-net-wc.c:488
 #, c-format
@@ -52,40 +53,40 @@ msgstr "Kimlik doğrulaması tələb olunur: %s"
 #: libs/net/grl-net-wc.c:493
 #, c-format
 msgid "The requested resource was not found: %s"
-msgstr "Sorğulanmış resurs tapılmadı: %s"
+msgstr "Tələb olunan resurs tapılmadı: %s"
 
 #: libs/net/grl-net-wc.c:500
 #, c-format
 msgid "The entry has been modified since it was downloaded: %s"
-msgstr "Daxiletmə endirildikdən sonra dəyişdirilib: %s"
+msgstr "Qeyd endirildikdən sonra dəyişdirilib: %s"
 
 #: libs/net/grl-net-wc.c:507 libs/net/grl-net-wc.c:615 libs/pls/grl-pls.c:496
 #: src/grl-source.c:1821 src/grl-source.c:1921 src/grl-source.c:2068
 #: src/grl-source.c:2325 src/grl-source.c:2446
 #, c-format
 msgid "Operation was cancelled"
-msgstr "Əməliyyat ləğv edildi"
+msgstr "Əməliyyatdan imtina edildi"
 
 #: libs/net/grl-net-wc.c:618 libs/net/grl-net-wc.c:676
 msgid "Data not available"
-msgstr "Məlumat əlçatan deyil"
+msgstr "Verilənlər əlçatan deyil"
 
 #: libs/net/grl-net-wc.c:731
 #, c-format
 msgid "Invalid URL %s"
-msgstr "Etibarsız %s URL-i"
+msgstr "Etibarsız URL: %s"
 
 #: src/grilo.c:218
 msgid "Semicolon-separated paths containing Grilo plugins"
-msgstr "Grilo qoşmalarını ehtiva edən nöqtəli vergüllə ayrılmış yollar"
+msgstr "Grilo plaginlərini ehtiva edən, nöqtəli vergüllə ayrılmış yollar"
 
 #: src/grilo.c:220
 msgid "Colon-separated paths containing Grilo plugins"
-msgstr "Grilo qoşmalarını ehtiva edən iki nöqtə ilə ayrılmış yollar"
+msgstr "Grilo plaginlərini ehtiva edən, iki nöqtə ilə ayrılmış yollar"
 
 #: src/grilo.c:223
 msgid "Colon-separated list of Grilo plugins to use"
-msgstr "İstifadə ediləcək Grilo qoşmalarının iki nöqtə ilə ayrılmış siyahısı"
+msgstr "İstifadə ediləcək Grilo plaginlərinin iki nöqtə ilə ayrılmış siyahısı"
 
 #: src/grilo.c:228
 msgid "Grilo Options"
@@ -98,94 +99,94 @@ msgstr "Grilo seçimlərini göstər"
 #: src/grl-multiple.c:134
 #, c-format
 msgid "No searchable sources available"
-msgstr "Axtarılabilən mənbələr mövcud deyil"
+msgstr "Axtarıla bilən mənbə yoxdur"
 
 #: src/grl-multiple.c:511
 #, c-format
 msgid "Could not resolve media for URI “%s”"
-msgstr ""
+msgstr "“%s” URI-si üçün medianı müəyyən etmək mümkün olmadı"
 
-#: src/grl-registry.c:499 src/grl-registry.c:1538
+#: src/grl-registry.c:498 src/grl-registry.c:1537
 #, c-format
 msgid "Plugin “%s” is already loaded"
-msgstr "\"%s\" qoşması artıq yüklənib"
+msgstr "“%s” plagini artıq yüklənib"
 
-#: src/grl-registry.c:523
+#: src/grl-registry.c:522
 #, c-format
 msgid "Failed to initialize plugin from %s"
-msgstr "%s ünvanından qoşma başladıla bilmədi"
+msgstr "%s yolundakı plagini işə hazırlamaq mümkün olmadı"
 
-#: src/grl-registry.c:565
+#: src/grl-registry.c:564
 #, c-format
 msgid "Metadata key “%s” already registered in different format"
-msgstr "\"%s\" meta məlumat açarı artıq fərqli formatda qeydiyyatdan keçib"
+msgstr "“%s” metaməlumat açarı artıq fərqli formatda qeydiyyatdan keçib"
 
-#: src/grl-registry.c:578
+#: src/grl-registry.c:577
 #, c-format
 msgid "Metadata key “%s” cannot be registered"
-msgstr "\"%s\" meta məlumat açarı qeydiyyatdan keçirilə bilməz"
+msgstr "“%s” metaməlumat açarını qeydiyyatdan keçirmək mümkün deyil"
 
-#: src/grl-registry.c:1144
+#: src/grl-registry.c:1143
 #, c-format
 msgid "Source with id “%s” was not found"
-msgstr "\"%s\" ID nömrəli mənbə tapılmadı"
+msgstr "“%s” identifikatorlu mənbə tapılmadı"
 
-#: src/grl-registry.c:1218
+#: src/grl-registry.c:1217
 #, c-format
 msgid "Failed to load plugin from %s"
-msgstr "%s ünvanından qoşma yüklənə bilmədi"
+msgstr "%s yolundakı plagini yükləmək mümkün olmadı"
 
-#: src/grl-registry.c:1227
+#: src/grl-registry.c:1226
 #, c-format
 msgid "Invalid plugin file %s"
-msgstr "Etibarsız %s qoşma faylı"
+msgstr "Etibarsız plagin faylı: %s"
 
-#: src/grl-registry.c:1238
+#: src/grl-registry.c:1237
 #, c-format
 msgid "“%s” is not a valid plugin file"
-msgstr "\"%s\" etibarlı qoşma faylı deyil"
+msgstr "“%s” etibarlı plagin faylı deyil"
 
-#: src/grl-registry.c:1257
+#: src/grl-registry.c:1256
 #, c-format
 msgid "Plugin “%s” already exists"
-msgstr "\"%s\" qoşması artıq mövcuddur"
+msgstr "“%s” plagini artıq mövcuddur"
 
-#: src/grl-registry.c:1420
+#: src/grl-registry.c:1419
 #, c-format
 msgid "Invalid path %s"
-msgstr "Etibarsız %s yolu"
+msgstr "Etibarsız yol: %s"
 
-#: src/grl-registry.c:1487
+#: src/grl-registry.c:1486
 #, c-format
 msgid "All configured plugin paths are invalid"
-msgstr "Bütün konfiqurasiya edilmiş qoşma yolları etibarsızdır"
+msgstr "Konfiqurasiya edilmiş bütün plagin yolları etibarsızdır"
 
-#: src/grl-registry.c:1527
+#: src/grl-registry.c:1526
 #, c-format
 msgid "Plugin “%s” not available"
-msgstr "\"%s\" qoşması əlçatan deyil"
+msgstr "“%s” plagini əlçatan deyil"
 
-#: src/grl-registry.c:1755
+#: src/grl-registry.c:1754
 #, c-format
 msgid "Plugin not found: “%s”"
-msgstr "Qoşma tapılmadı: \"%s\""
+msgstr "Plagin tapılmadı: “%s”"
 
-#: src/grl-registry.c:2066
+#: src/grl-registry.c:2065
 #, c-format
 msgid "Plugin configuration does not contain “plugin-id” reference"
-msgstr "Plagin konfiqurasiyasında \"plugin-id\" istinadı yoxdur"
+msgstr "Plagin konfiqurasiyasında “plugin-id” istinadı yoxdur"
 
 #: src/grl-source.c:2775
 #, c-format
 msgid "Some keys could not be written"
-msgstr "Bəzi açarlar yazıla bilmədi"
+msgstr "Bəzi açarları yazmaq mümkün olmadı"
 
 #: src/grl-source.c:2848
 #, c-format
 msgid "None of the specified keys are writable"
-msgstr "Göstərilən açarlardan heç biri yazıla bilməz"
+msgstr "Göstərilən açarların heç birinə yazmaq mümkün deyil"
 
 #: src/grl-source.c:4191
 #, c-format
 msgid "Media has no “id”, cannot remove"
-msgstr "Medianın \"id\"si yoxdur; yığışdırıla bilməz"
+msgstr "Medianın “id” dəyəri yoxdur, silmək mümkün deyil"
