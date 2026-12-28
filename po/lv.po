@@ -5,73 +5,70 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/grilo/issues\n"
-"POT-Creation-Date: 2018-07-27 21:05+0000\n"
-"PO-Revision-Date: 2018-09-02 17:36+0200\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/grilo/issues/\n"
+"POT-Creation-Date: 2026-11-21 13:28+0000\n"
+"PO-Revision-Date: 2026-12-28 14:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : n%10==1 && n%100!=11 ? 1 : 2);\n"
 "X-Generator: Lokalize 2.0\n"
 
-#: libs/net/grl-net-mock.c:86
+#: libs/net/grl-net-mock.c:93
 msgid "No mock definition found"
 msgstr "Nav atrasta maketa definīcija"
 
-#: libs/net/grl-net-mock.c:98
+#: libs/net/grl-net-mock.c:104
 #, c-format
 msgid "Could not find mock content %s"
-msgstr "Nevar atrast maketa saturu %s"
+msgstr "Neizdevās atrast maketa saturu %s"
 
-#: libs/net/grl-net-mock.c:116
+#: libs/net/grl-net-mock.c:121
 #, c-format
 msgid "Could not access mock content: %s"
-msgstr "Nevar piekļūt maketa saturam %s"
+msgstr "Neizdevās piekļūt maketa saturam: %s"
 
-#: libs/net/grl-net-wc.c:442
+#: libs/net/grl-net-wc.c:465
 msgid "Cannot connect to the server"
-msgstr "Nevar savienoties ar serveri"
+msgstr "Neizdevās savienoties ar serveri"
 
-#: libs/net/grl-net-wc.c:448
+#: libs/net/grl-net-wc.c:471
 msgid "Cannot connect to the proxy server"
-msgstr "Nevar savienoties ar starpniekserveri"
+msgstr "Neizdevās savienoties ar starpniekserveri"
 
-#: libs/net/grl-net-wc.c:455
+#: libs/net/grl-net-wc.c:481
 #, c-format
 msgid "Invalid request URI or header: %s"
-msgstr "Nederīgs pieprasītais URI vai galvene — %s"
+msgstr "Nederīgs pieprasījuma URI vai galvene — %s"
 
-#: libs/net/grl-net-wc.c:462
+#: libs/net/grl-net-wc.c:488
 #, c-format
 msgid "Authentication required: %s"
 msgstr "Nepieciešama autentifikācija — %s"
 
-#: libs/net/grl-net-wc.c:467
+#: libs/net/grl-net-wc.c:493
 #, c-format
 msgid "The requested resource was not found: %s"
 msgstr "Pieprasītais resurs netika atrasts — %s"
 
-#: libs/net/grl-net-wc.c:474
+#: libs/net/grl-net-wc.c:500
 #, c-format
 msgid "The entry has been modified since it was downloaded: %s"
-msgstr "Ieraksts ir mainījies kopš tas tika lejupielādēts — %s"
+msgstr "Ieraksts ir mainīts, kopš tas tika lejupielādēts — %s"
 
-#: libs/net/grl-net-wc.c:480 libs/net/grl-net-wc.c:592 libs/pls/grl-pls.c:490
-#: src/grl-source.c:1821 src/grl-source.c:1921 src/grl-source.c:2068
-#: src/grl-source.c:2325 src/grl-source.c:2446
+#: libs/net/grl-net-wc.c:507 libs/net/grl-net-wc.c:615 libs/pls/grl-pls.c:496 src/grl-source.c:1821 src/grl-source.c:1921 src/grl-source.c:2068 src/grl-source.c:2325 src/grl-source.c:2446
 #, c-format
 msgid "Operation was cancelled"
 msgstr "Darbība tika atcelta"
 
-#: libs/net/grl-net-wc.c:596 libs/net/grl-net-wc.c:640
+#: libs/net/grl-net-wc.c:618 libs/net/grl-net-wc.c:676
 msgid "Data not available"
 msgstr "Dati nav pieejami"
 
-#: libs/net/grl-net-wc.c:691
+#: libs/net/grl-net-wc.c:731
 #, c-format
 msgid "Invalid URL %s"
 msgstr "Nederīgs URL %s"
@@ -86,7 +83,7 @@ msgstr "Ar kolu atdalītie ceļi, kuri satur Grilo spraudņus"
 
 #: src/grilo.c:223
 msgid "Colon-separated list of Grilo plugins to use"
-msgstr "Ar kolu atdalītie ceļi, kuri satur Grilo izmantojamos spraudņus"
+msgstr "Ar kolu atdalīts izmantojamo Grilo spraudņu saraksts"
 
 #: src/grilo.c:228
 msgid "Grilo Options"
@@ -99,108 +96,94 @@ msgstr "Rādīt Grilo opcijas"
 #: src/grl-multiple.c:134
 #, c-format
 msgid "No searchable sources available"
-msgstr "Nav atrastu meklējamu avotu"
+msgstr "Nav pieejams neviens meklējams avots"
 
 #: src/grl-multiple.c:511
 #, c-format
-#| msgid "Could not resolve media for URI '%s'"
 msgid "Could not resolve media for URI “%s”"
-msgstr "Nevarēja uzmeklēt mediju “%s” URI"
+msgstr "Neizdevās noteikt multivides saturu URI „%s”"
 
-#: src/grl-registry.c:457 src/grl-registry.c:1438
+#: src/grl-registry.c:498 src/grl-registry.c:1537
 #, c-format
-#| msgid "Plugin '%s' is already loaded"
 msgid "Plugin “%s” is already loaded"
-msgstr "Spraudnis “%s” jau ir ielādēts"
+msgstr "Spraudnis „%s” jau ir ielādēts"
 
-#: src/grl-registry.c:481
+#: src/grl-registry.c:522
 #, c-format
 msgid "Failed to initialize plugin from %s"
 msgstr "Neizdevās inicializēt spraudni no %s"
 
-#: src/grl-registry.c:523
+#: src/grl-registry.c:564
 #, c-format
-#| msgid "Metadata key '%s' already registered in different format"
 msgid "Metadata key “%s” already registered in different format"
-msgstr "Metadatu atslēga “%s” jau ir reģistrēta citam formātam"
+msgstr "Metadatu atslēga „%s” jau ir reģistrēta citā formātā"
 
-#: src/grl-registry.c:536
+#: src/grl-registry.c:577
 #, c-format
-#| msgid "Metadata key '%s' cannot be registered"
 msgid "Metadata key “%s” cannot be registered"
-msgstr "Metadatu atslēgu “%s” nevar reģistrēt"
+msgstr "Metadatu atslēgu „%s” nevar reģistrēt"
 
-#: src/grl-registry.c:1044
+#: src/grl-registry.c:1143
 #, c-format
-#| msgid "Source with id '%s' was not found"
 msgid "Source with id “%s” was not found"
-msgstr "Avots ar id “%s” nav atrasts"
+msgstr "Avots ar id „%s” nav atrasts"
 
-#: src/grl-registry.c:1118
+#: src/grl-registry.c:1217
 #, c-format
 msgid "Failed to load plugin from %s"
-msgstr "Nevarēja ielādēt spraudni no %s"
+msgstr "Neizdevās ielādēt spraudni no %s"
 
-#: src/grl-registry.c:1127
+#: src/grl-registry.c:1226
 #, c-format
 msgid "Invalid plugin file %s"
 msgstr "Nederīga spraudņa datne %s"
 
-#: src/grl-registry.c:1138
+#: src/grl-registry.c:1237
 #, c-format
-#| msgid "'%s' is not a valid plugin file"
 msgid "“%s” is not a valid plugin file"
-msgstr "“%s” nav derīga spraudņa datne"
+msgstr "„%s” nav derīga spraudņa datne"
 
-#: src/grl-registry.c:1157
+#: src/grl-registry.c:1256
 #, c-format
-#| msgid "Plugin '%s' already exists"
 msgid "Plugin “%s” already exists"
-msgstr "Spraudnis “%s” jau eksistē"
+msgstr "Spraudnis „%s” jau eksistē"
 
-#: src/grl-registry.c:1320
+#: src/grl-registry.c:1419
 #, c-format
 msgid "Invalid path %s"
 msgstr "Nederīgs ceļš %s"
 
-#: src/grl-registry.c:1387
+#: src/grl-registry.c:1486
 #, c-format
 msgid "All configured plugin paths are invalid"
 msgstr "Visi konfigurētie spraudņu ceļi ir nederīgi"
 
-#: src/grl-registry.c:1427
+#: src/grl-registry.c:1526
 #, c-format
-#| msgid "Plugin '%s' not available"
 msgid "Plugin “%s” not available"
-msgstr "Spraudnis “%s” nav pieejams"
+msgstr "Spraudnis „%s” nav pieejams"
 
-#: src/grl-registry.c:1655
+#: src/grl-registry.c:1754
 #, c-format
-#| msgid "Plugin not found: '%s'"
 msgid "Plugin not found: “%s”"
-msgstr "Spraudnis nav atrasts — “%s”"
+msgstr "Spraudnis nav atrasts — „%s”"
 
-#: src/grl-registry.c:1966
+#: src/grl-registry.c:2065
 #, c-format
-#| msgid "Plugin configuration does not contain 'plugin-id' reference"
 msgid "Plugin configuration does not contain “plugin-id” reference"
-msgstr "Spraudņa konfigurācija nesatur “plugin-id” norādi"
+msgstr "Spraudņa konfigurācijā nav norādes „plugin-id”"
 
 #: src/grl-source.c:2775
 #, c-format
 msgid "Some keys could not be written"
-msgstr "Dažas atslēgas nevar rakstīt"
+msgstr "Dažas atslēgas neizdevās ierakstīt"
 
 #: src/grl-source.c:2848
 #, c-format
 msgid "None of the specified keys are writable"
-msgstr "Neviena no norādītajām atslēgām nav rakstāmas"
+msgstr "Nevienā no norādītajām atslēgām nevar rakstīt"
 
 #: src/grl-source.c:4191
 #, c-format
-#| msgid "Media has no 'id', cannot remove"
 msgid "Media has no “id”, cannot remove"
-msgstr "Medijam nav “id”, nevar izņemt"
-
-#~ msgid "Unhandled status: %s"
-#~ msgstr "Neapstrādātās status — %s"
+msgstr "Multivides saturam nav „id”, nevar izņemt"
